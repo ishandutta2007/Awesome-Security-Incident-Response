@@ -69,37 +69,37 @@ The global **Security Incident Response** services and solutions market is estim
 
 ## 🧰 Open-Source GitHub Projects
 
-- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation, monitoring, and analytics framework for endpoint visibility and incident response across Linux, macOS, and Windows.
 
-- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Unified open-source XDR and SIEM platform providing threat detection, integrity monitoring, incident response, and compliance across cloud and on-prem workloads.
 
-- **[MISP (`MISP/MISP`)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+- **[MISP (`MISP/MISP`)](https://github.com/MISP/MISP)** [![GitHub_Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
   Leading open-source Threat Intelligence Platform for sharing, storing, and correlating structured IOCs and observables with TheHive, Shuffle, and SIEM/SOAR tools.
 
-- **[Dispatch (`Netflix/dispatch`)](https://github.com/Netflix/dispatch)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/dispatch?style=social&color=white)](https://github.com/Netflix/dispatch/stargazers)  
+- **[Dispatch (`Netflix/dispatch`)](https://github.com/Netflix/dispatch)** [![GitHub_Stars](https://img.shields.io/github/stars/Netflix/dispatch?style=social&color=white)](https://github.com/Netflix/dispatch/stargazers)  
   Netflix's open-source crisis and security incident management orchestration framework automating Slack war rooms, Google Docs postmortems, Zoom bridges, and Jira tickets.
 
-- **[GRR Rapid Response (`google/grr`)](https://github.com/google/grr)** [![GitHub stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
+- **[GRR Rapid Response (`google/grr`)](https://github.com/google/grr)** [![GitHub_Stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
   Google's open-source incident response framework focused on remote live forensics, memory/filesystem artifact collection, and fleet-wide hunting across Windows, Linux, and macOS.
 
-- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source endpoint visibility, digital forensics, and incident response (DFIR) platform using VQL queries to hunt, collect artifacts, and quarantine compromised hosts.
 
-- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+- **[TheHive (`TheHive-Project/TheHive`)](https://github.com/TheHive-Project/TheHive)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Industry-standard, scalable open-source Security Incident Response Platform (SIRP) enabling SOC and CSIRT teams to triage alerts, track observables, and collaborate on investigations.
 
-- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
+- **[Shuffle (`Shuffle/Shuffle`)](https://github.com/Shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/Shuffle/Shuffle?style=social&color=white)](https://github.com/Shuffle/Shuffle/stargazers)  
   Leading open-source Security Orchestration, Automation, and Response (SOAR) platform featuring a visual drag-and-drop workflow builder, OpenAPI app generator, and SIEM/EDR connectors.
 
-- **[FIR (`certsocietegenerale/FIR`)](https://github.com/certsocietegenerale/FIR)** [![GitHub stars](https://img.shields.io/github/stars/certsocietegenerale/FIR?style=social&color=white)](https://github.com/certsocietegenerale/FIR/stargazers)  
+- **[FIR (`certsocietegenerale/FIR`)](https://github.com/certsocietegenerale/FIR)** [![GitHub_Stars](https://img.shields.io/github/stars/certsocietegenerale/FIR?style=social&color=white)](https://github.com/certsocietegenerale/FIR/stargazers)  
   Fast Incident Response platform designed by CERT Societe Generale for CSIRTs, CERTs, and SOCs to track, triage, and manage security incidents efficiently.
 
-- **[DFIR-IRIS (`dfir-iris/iris-web`)](https://github.com/dfir-iris/iris-web)** [![GitHub stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
+- **[DFIR-IRIS (`dfir-iris/iris-web`)](https://github.com/dfir-iris/iris-web)** [![GitHub_Stars](https://img.shields.io/github/stars/dfir-iris/iris-web?style=social&color=white)](https://github.com/dfir-iris/iris-web/stargazers)  
   Collaborative open-source digital forensics and incident response platform built for investigators to manage assets, IOCs, MITRE ATT&CK timelines, notes, and MISP/IntelOwl modules.
 
-- **[Cortex (`TheHive-Project/Cortex`)](https://github.com/TheHive-Project/Cortex)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/Cortex?style=social&color=white)](https://github.com/TheHive-Project/Cortex/stargazers)  
+- **[Cortex (`TheHive-Project/Cortex`)](https://github.com/TheHive-Project/Cortex)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/Cortex?style=social&color=white)](https://github.com/TheHive-Project/Cortex/stargazers)  
   Open-source observable analysis and active response engine designed to pair with TheHive for bulk IOC enrichment and automated containment actions across 100+ analyzers.
 
 
